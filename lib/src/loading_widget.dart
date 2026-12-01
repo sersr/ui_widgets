@@ -78,7 +78,10 @@ class _LoadingPageWidgetState extends State<LoadingPageWidget> {
     );
 
     return Stack(
-      children: [widget.child, Positioned.fill(child: loadingWidget)],
+      children: [
+        widget.child,
+        Positioned.fill(child: loadingWidget),
+      ],
     );
   }
 }

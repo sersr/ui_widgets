@@ -2,12 +2,11 @@ import 'package:permission_handler/permission_handler.dart';
 
 class PermissionChecker {
   static Future<bool> requestAll() async {
-    Map<Permission, PermissionStatus> statuses =
-        await [
-          Permission.storage,
-          Permission.camera,
-          Permission.microphone,
-        ].request();
+    Map<Permission, PermissionStatus> statuses = await [
+      Permission.storage,
+      Permission.camera,
+      Permission.microphone,
+    ].request();
 
     return !statuses.values.any((element) => !element.isGranted);
   }

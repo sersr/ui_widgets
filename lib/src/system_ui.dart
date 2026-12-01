@@ -18,12 +18,14 @@ class SystemUI extends StatelessWidget {
   Widget build(BuildContext context) {
     final style = SystemUiOverlayStyle(
       statusBarBrightness: statusBgLight ? Brightness.light : Brightness.dark,
-      statusBarIconBrightness:
-          statusBgLight ? Brightness.dark : Brightness.light,
+      statusBarIconBrightness: statusBgLight
+          ? Brightness.dark
+          : Brightness.light,
       statusBarColor: Colors.transparent,
       systemNavigationBarColor: navBarColor ?? Colors.white,
-      systemNavigationBarIconBrightness:
-          navBgLight ? Brightness.dark : Brightness.light,
+      systemNavigationBarIconBrightness: navBgLight
+          ? Brightness.dark
+          : Brightness.light,
     );
 
     return AnnotatedRegion(value: style, child: child);

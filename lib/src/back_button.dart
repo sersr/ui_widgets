@@ -5,11 +5,11 @@ import 'button.dart';
 /// 返回按钮
 class BaseBackButton extends StatelessWidget {
   const BaseBackButton({super.key, this.onBack})
-      : color = Colors.white,
-        overlayColor = const Color.fromARGB(67, 236, 236, 236);
+    : color = Colors.white,
+      overlayColor = const Color.fromARGB(67, 236, 236, 236);
   const BaseBackButton.black({super.key, this.onBack})
-      : color = Colors.black,
-        overlayColor = const Color.fromARGB(161, 203, 203, 203);
+    : color = Colors.black,
+      overlayColor = const Color.fromARGB(161, 203, 203, 203);
 
   final VoidCallback? onBack;
   final Color color;
@@ -43,12 +43,12 @@ class BaseBackButton extends StatelessWidget {
 /// 按钮范围比较小
 
 class BaseBackClosedButton extends StatelessWidget {
-  const BaseBackClosedButton({super.key,this.onBack})
-      : color = Colors.white,
-        overlayColor = const Color.fromARGB(67, 236, 236, 236);
-  const BaseBackClosedButton.black({super.key,this.onBack})
-      : color = Colors.black,
-        overlayColor = const Color.fromARGB(161, 203, 203, 203);
+  const BaseBackClosedButton({super.key, this.onBack})
+    : color = Colors.white,
+      overlayColor = const Color.fromARGB(67, 236, 236, 236);
+  const BaseBackClosedButton.black({super.key, this.onBack})
+    : color = Colors.black,
+      overlayColor = const Color.fromARGB(161, 203, 203, 203);
 
   final Color color;
   final Color overlayColor;
@@ -77,8 +77,8 @@ class BaseBackClosedButton extends StatelessWidget {
 
 class BgBackButton extends StatelessWidget {
   const BgBackButton({super.key, this.left})
-      : color = Colors.black,
-        overlayColor = const Color.fromARGB(161, 203, 203, 203);
+    : color = Colors.black,
+      overlayColor = const Color.fromARGB(161, 203, 203, 203);
 
   final Color color;
   final Color overlayColor;

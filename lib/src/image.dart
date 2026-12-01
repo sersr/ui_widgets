@@ -48,8 +48,6 @@ class AImage extends StatelessWidget {
   }
 }
 
-
-
 class NetImage extends StatelessWidget {
   const NetImage(
     this.name, {
@@ -140,7 +138,6 @@ class NetImage extends StatelessWidget {
   }
 }
 
-
 /// 获取图片宽高，加载错误情况返回 Rect.zero.（单位 px）
 Future<Rect> getImageWH({
   Image? image,
@@ -199,8 +196,6 @@ Future<Rect> getImageWH({
   }
   return completer.future;
 }
-
-
 
 class SvgImage extends StatelessWidget {
   const SvgImage(

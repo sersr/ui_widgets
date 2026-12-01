@@ -54,7 +54,8 @@ RunningDelegate buildDefaultRefresh(
       // }
 
       // final child = Text(text, style: TextStyle(color: color));
-      final stop = !running &&
+      final stop =
+          !running &&
           !success &&
           (mode.index < RefreshLoadingMode.running.index ||
               mode == RefreshLoadingMode.ignore);
@@ -245,8 +246,8 @@ class _RefreshState extends State<Refresh> {
       final render = _spaceKey.currentContext?.findRenderObject();
       if (render is RenderSliverFillRemaining) {
         if (render.geometry?.hasVisualOverflow == true) {
-          final position =
-              Scrollable.maybeOf(_spaceKey.currentContext!)?.position;
+          final position = Scrollable.maybeOf(_spaceKey.currentContext!)
+              ?.position;
           position?.jumpTo(position.maxScrollExtent);
         }
       }
@@ -626,7 +627,8 @@ abstract class _RefreshBase extends ChangeNotifier {
   bool getCanLoading(ScrollStartNotification n);
 
   void reset(ScrollStartNotification n) {
-    canLoading = getCanLoading(n) ||
+    canLoading =
+        getCanLoading(n) ||
         runningDelegate?.triggerMode == RefreshIndicatorTriggerMode.anywhere;
     if (!canLoading) return;
     _setMode(RefreshLoadingMode.dragStart);
@@ -679,7 +681,8 @@ abstract class _RefreshBase extends ChangeNotifier {
       if (notification.depth > 0) return false;
     }
     if (notification is ScrollMetricsNotification) {
-      short = notification.metrics.maxScrollExtent <=
+      short =
+          notification.metrics.maxScrollExtent <=
           notification.metrics.viewportDimension;
     }
 
